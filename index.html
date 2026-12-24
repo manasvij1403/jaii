@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy 23rd, Jaiuuu</title>
+<meta name="claude:search" content="An animated birthday page with two cartoon characters who act out a story. It has a photo album, a birthday cake to cut and a letter.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Fraunces:wght@600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#14305c;--deep:#0a1b38;--foam:#eaf4ff;--rose:#ff5d7d;--gold:#ffcf5c;color-scheme:dark;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--deep);color:var(--foam);font:500 17px/1.5 'Baloo 2',system-ui,sans-serif;text-align:center;overflow-x:hidden}
+section{max-width:520px;margin:auto;padding:48px 18px}
+h1{font-size:clamp(2.6rem,13vw,4.2rem);line-height:1.05;color:var(--gold)}h2{font-size:1.8rem;line-height:1.2;margin-bottom:14px}
+button{font:800 1rem 'Baloo 2',sans-serif;background:var(--rose);color:#2b0610;border:0;border-radius:99px;padding:12px 26px;cursor:pointer;margin-top:14px}
+button:disabled{opacity:.35}button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--gold)}
+.stage{position:relative;height:320px;border-radius:24px;overflow:hidden;background:linear-gradient(#27508a,#ef8f8a 75%,#3a2d4f 75%)}
+.who{position:absolute;bottom:24px;width:130px;animation:bob 1.8s ease-in-out infinite;transition:left 1s,right 1s}
+#him{left:12%}#her{right:12%;animation-delay:.6s}
+.near #him{left:22%}.near #her{right:22%}
+.prop{position:absolute;font-size:52px;left:50%;top:38%;translate:-50%;animation:pop .7s}
+.sky{position:absolute;top:14px;width:100%;font-size:34px}
+@keyframes bob{50%{translate:0 -9px}}@keyframes pop{from{scale:0;rotate:-40deg}}
+#story p{min-height:104px;margin-top:14px}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{background:#fff;color:#14305c;padding:8px 8px 4px;rotate:-2deg}figure:nth-child(even){rotate:3deg}
+figure img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+#cake{position:relative;width:260px;height:230px;margin:20px auto;cursor:pointer}
+.half{position:absolute;inset:0;transition:translate .8s,rotate .8s}
+.l{clip-path:inset(0 50% 0 0)}.r{clip-path:inset(0 0 0 50%)}
+.cut .l{translate:-22px;rotate:-4deg}.cut .r{translate:22px;rotate:4deg}
+.tier{position:absolute;bottom:0;left:10px;right:10px;height:110px;border-radius:18px 18px 8px 8px;background:linear-gradient(#fff0f3 24%,#7a3f2b 24% 55%,#ffb3c1 55% 63%,#7a3f2b 63%)}
+.name{position:absolute;bottom:22px;width:100%;font-size:1.5rem;font-weight:800;color:#fff}
+.c{position:absolute;bottom:108px;width:10px;height:48px;background:repeating-linear-gradient(45deg,var(--gold) 0 6px,var(--rose) 6px 12px)}
+.c::after{content:"";position:absolute;top:-22px;left:-2px;width:14px;height:22px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:#ffb02e;box-shadow:0 0 18px 6px #ffb02e88;animation:bob .5s infinite}
+.out .c::after{display:none}
+#knife{position:absolute;left:50%;top:-30px;font-size:60px;opacity:0;translate:-50%}
+.cut #knife{animation:slice .9s}@keyframes slice{20%{opacity:1}80%{opacity:1;translate:-50% 180px}}
+.bit{position:fixed;top:-20px;width:9px;height:14px;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{translate:0 110vh;rotate:720deg}}
+#letter{background:var(--foam);color:var(--deep);border-radius:20px;padding:26px 20px;text-align:left}#letter p{margin-bottom:12px}
+.air{height:340px;text-align:center}.air .who{bottom:14px}
+.board{background:#101522;color:var(--gold);padding:10px;font-size:.9rem}
+.plane{position:absolute;top:72px;left:-60px;font-size:40px;animation:fly 6s linear infinite}@keyframes fly{to{left:110%}}
+.walk{animation:come 2.5s ease-out,bob 1.8s 2.5s ease-in-out infinite}@keyframes come{from{translate:-200px}}
+.ship{background:linear-gradient(#0a1b38,#1d4c80)}
+.deck{display:flex;justify-content:space-between;padding:0 24px;margin-bottom:-60px}.deck .who{position:static;width:110px}
+.ship #cake{margin:0 auto;height:150px;width:240px}.ship .c{left:auto}
+.hull{background:#b8364f;border-top:12px solid #f4f7ff;clip-path:polygon(0 0,100% 0,88% 100%,12% 100%);padding:16px;font-weight:800}
+.sea{white-space:nowrap;overflow:hidden;font-size:42px;margin-top:-14px;position:relative;animation:bob 2.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}.bit{display:none}}
+/* soft evening theme */
+:root{--deep:#171330;--foam:#fbf1ea;--rose:#f2a7b5;--gold:#f6d59a}
+body{font-family:Quicksand,system-ui,sans-serif;background:radial-gradient(circle at 20% 0,#4a2f5e,transparent 60%),linear-gradient(#171330,#241a44 50%,#171330);background-attachment:fixed}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600}
+figcaption,#letter p{font-family:Caveat,cursive;font-size:1.3rem;line-height:1.35}
+button{font-family:Quicksand,sans-serif;font-weight:700;box-shadow:0 6px 24px #f2a7b555}
+.stage,video,.board{box-shadow:0 14px 40px #0007}
+.stage{background:linear-gradient(#3b3470,#e9a0a8 75%,#2e2446 75%)}
+figure{border-radius:6px;box-shadow:0 10px 26px #0007}
+.little{width:200px;margin:-10px auto 22px;rotate:-3deg}.little img{width:100%;display:block}
+.ship{background:linear-gradient(transparent,#1d3b6b,transparent)}
+#letter{background:#fff8f1;box-shadow:0 0 50px #f6d59a44}
+</style></head><body>
+<section>
+<div class="stage near air"><div class="board">✈ MUMBAI AIRPORT · ARRIVALS<br><b>JAIUUU · LANDED · turning 23</b></div><div class="plane">✈️</div><div class="who walk" id="ah"></div><div class="who" id="as"></div></div>
+<figure class="little"><img src="little-jai.jpg" alt="Jai as a little boy"><figcaption>The birthday boy, early edition</figcaption></figure>
+<h1>Happy birthday, Jaiuuu</h1>
+<p style="margin-top:12px">Starting where we first met. No luggage needed.</p>
+<button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Come, I’ll show you</button>
+</section>
+<section id="story">
+<h2 id="t" aria-live="polite"></h2>
+<div class="stage" id="stage"><div class="sky" id="sky"></div><div class="who" id="him"></div><div class="prop" id="prop"></div><div class="who" id="her"></div></div>
+<p id="d" aria-live="polite"></p>
+<button id="back">Back</button> <button id="next">Next</button>
+</section>
+<section><h2>Us, for real this time</h2><div class="pics">
+<figure><img src="photo1.jpg" alt="Us at a festive night"><figcaption>Looking very put together, for once.</figcaption></figure>
+<figure><img src="photo2.jpg" alt="Us at a dessert table"><figcaption>Ice cream, and both of us behaving.</figcaption></figure>
+<figure><img src="photo3.jpg" alt="Us in matching purple"><figcaption>Matching. Yes, we are those people.</figcaption></figure>
+<figure><img src="photo4.jpg" alt="Our mirror selfie"><figcaption>My favourite place to stand.</figcaption></figure>
+<figure><img src="photo5.jpg" alt="Jai kissing my head"><figcaption>You being soft. Me, making that face.</figcaption></figure>
+<figure><img src="photo6.jpg" alt="Us asleep on a train"><figcaption>Proof that you nap. So do I.</figcaption></figure>
+<figure style="grid-column:1/-1"><img style="aspect-ratio:auto" src="photo7.jpg" alt="A cat in glasses beside us in the same glasses"><figcaption>The cat wore it best. Sorry.</figcaption></figure>
+</div><video controls playsinline preload="metadata" poster="photo8.jpg" src="video.mp4" style="width:100%;margin-top:24px;border-radius:18px"></video><p>Press play.</p></section>
+<section class="ship">
+<h2 id="ct">Make a wish, Jaiuuu</h2>
+<div class="deck"><div class="who" id="sh"></div><div class="who" id="ss"></div></div>
+<div id="cake" tabindex="0" role="button" aria-label="Birthday cake">
+<div class="half l"></div><div class="half r"></div><div id="knife">🔪</div></div>
+<div class="hull">⚓ S.S. JAIUUU</div><div class="sea">🌊🌊🌊🌊🌊🌊🌊🌊</div>
+<button id="act">Blow out the candles</button>
+</section>
+<section><div id="letter">
+<p>I never knew Instagram would give me something this special in my life.</p>
+<p>Happiest birthday, Jai ❤️</p>
+<p>I cannot explain in words what you are to me.</p>
+<p>Thank you for being the most caring person. I know sometimes you laugh at things you shouldn't, but I still love it.</p>
+<p>I adore every part of you, those cute little habits of yours (except a few ones).</p>
+<p>2026 has been the greatest year for me because of you and I cannot be more grateful.</p>
+<p>No matter what, I will always be there, just a call away.</p>
+<p>Your work takes you out to sea and I know distance is a part of this. But every time we've met, it has been worth the wait.</p>
+<p style="margin-top:22px">Sending virtual hugs and kisses😚<br>Lots of love<br>Manss</p>
+</div></section>
+<script>
+const $=id=>document.getElementById(id);
+const FACE=['photo10.jpg','photo11.jpg'];let uid=0;
+function person(g,shirt){const id='f'+uid++,h=g?'':'<path d="M22 62Q18 2 65 4T108 62L114 150Q90 162 82 120H48Q40 162 16 150Z" fill="#24150f"/>';
+return `<svg viewBox="0 0 130 210" aria-hidden="true">${h}<path d="M48 170V205M82 170V205" stroke="#232a44" stroke-width="18"/><path d="${g?'M32 180L38 108Q65 90 92 108L98 180Z':'M22 182L44 106Q65 92 86 106L108 182Z'}" fill="${shirt}"/><clipPath id="${id}"><ellipse cx="65" cy="62" rx="38" ry="48"/></clipPath><image href="${FACE[g]}" x="25" y="9" width="80" height="108" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/></svg>`}
+const S=[
+['One Instagram chat','Neither of us knew it would get this far. Imagine if one of us had not replied.','📱','💬',0],
+['Airport, day one','You came straight from your exam, with a rose. Good start, honestly.','🌹','✈️',1],
+['And chocolate','You clearly knew what you were doing.','🍫','✈️',1],
+['Fries','We had fries and talked. Very simple, and I still think about it.','🍟','💛',1],
+['The three others','Ayush, Aaradh and Hassan were with you. I only saw them later.','👀','🧍 🧍 🧍',0],
+['Nutcracker, and more','Then we kept meeting. Nutcracker, and a lot of other places.','☕','🏙️',1],
+['Then, the ship','Your work takes you far. I have not yet found a way to fit in your bag.','🌊','🚢 🌙',0],
+['23 already','There is cake on the ship. Scroll down.','🎂','🎈',1]];
+let i=0;$('him').innerHTML=person(1,'#f4f7ff');$('her').innerHTML=person(0,'#e0354b');
+function show(){const [t,d,p,s,n]=S[i];$('t').textContent=t;$('d').textContent=d;$('sky').textContent=s;$('prop').textContent=p;$('prop').style.animation='none';$('prop').offsetWidth;$('prop').style.animation='';$('stage').classList.toggle('near',!!n);$('back').disabled=!i;$('next').disabled=i==S.length-1}
+$('next').onclick=()=>{i++;show()};$('back').onclick=()=>{i--;show()};show();
+document.querySelectorAll('.half').forEach(e=>e.innerHTML='<div class="c" style="left:80px"></div><div class="c" style="left:170px"></div><div class="tier"><div class="name">Jaiuuu 23</div></div>');
+let step=0;
+function party(){for(let k=0;k<90;k++){const b=document.createElement('i');b.className='bit';b.style.cssText=`left:${Math.random()*100}vw;background:${['#ff5d7d','#ffcf5c','#7ee0ff','#fff'][k%4]};animation-delay:${Math.random()}s`;document.body.append(b);setTimeout(()=>b.remove(),4500)}}
+function act(){const c=$('cake');if(step==0){c.classList.add('out');$('ct').textContent='Wish made. Now cut it!';$('act').textContent='Cut the cake'}
+else if(step==1){c.classList.add('cut');$('ct').textContent='Happy birthday, Jaiuuu! 🎉';$('act').textContent='Light it again';party()}
+else{c.className='';$('ct').textContent='Make a wish, Jaiuuu';$('act').textContent='Blow out the candles'}step=(step+1)%3}
+$('act').onclick=$('cake').onclick=act;
+$('cake').onkeydown=e=>{if(e.key=='Enter')act()};
+</script></body></html>
